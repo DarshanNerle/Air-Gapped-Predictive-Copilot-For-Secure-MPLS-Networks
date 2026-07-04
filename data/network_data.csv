@@ -1,0 +1,4 @@
+Timestamp,Router,CPU,Memory,Latency,PacketLoss,Status
+14:54:29,R1,83,26,265,23,Critical
+14:54:29,R2,87,24,96,16,Critical
+14:54:29,R3,49,37,116,6,Warning
